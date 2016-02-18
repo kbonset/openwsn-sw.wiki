@@ -6,4 +6,4 @@
 * mac_wireshark_workaround -- Fix 802.15.4 frame generation for DAG root. As of 2016 Feb, this workaround probably is obsolete with the latest Wireshark.
 
 ## Test Branches
-* test-uart-workaround-on-comm-fix -- Contains both _samr21-comm-fix_ and _samr21-uart-workaround_ branches.
+* test-uart-workaround-on-comm-fix -- Contains _samr21-comm-fix_, _samr21-uart-workaround_, and _develop_SW-214_ branches.
